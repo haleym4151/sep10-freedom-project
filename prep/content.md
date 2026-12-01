@@ -59,5 +59,17 @@ Topic: **Arts/Crafts/Design**
  * This would considerably be both Hardware & Software due the fact that it is a physical sketchbook/notebook that can become a sketch-pad, that connects to Bluetooth & has it's very own app to pair with it. On the website itself it is a bit pricey, but if you look hard enough like on Amazon you can get for a lot cheaper with of course other cheaper alternatives.
 
 ## Part B: possible future technology
-* Idea
-  * Detail
+Color picker pen for traditional artists:
+  * Can detect different colors
+  * All inside of a small, not that big of a casing
+  * Can make pen ink that same color
+  * Would look like one of those multicolored pens
+  * One of the nibs would be the detector & all you do is pull down the detector
+  * Has a little screen to type in the hex code of any color you like
+  * Has the two different primary colors; rgb & myc
+  * Will have black & a very pigmented white
+  * Smooth formula of the ink
+  * 6 inches in height & 2 & 1/2 in width
+  * Water & smug proof
+  * Two different formulas that people can use: one is the Water & smug proof while the other is more of a water base for the custom brush nib
+  * 
