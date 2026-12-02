@@ -72,4 +72,6 @@ Color picker pen for traditional artists:
   * 6 inches in height & 2 & 1/2 in width
   * Water & smug proof
   * Two different formulas that people can use: one is the Water & smug proof while the other is more of a water base for the custom brush nib
-  * 
+  * Will have a custom brush tip nib for people who like shading without cross hatching or they can do both
+  * Is durable enough where it wont break if you accidentally sit or step on it
+  * Will hopefully be made out of a light, durable metal & or plastic 
