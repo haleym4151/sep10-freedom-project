@@ -76,3 +76,6 @@ Color picker pen for traditional artists:
     * Has a little screen to type in the hex code of any color you like to make that color you type (or will be a separate add on instead of fiscally being on the pen)
   * Instructions on how to refill, clean & care for the pen
     * Care meaning, how to properly use the pen when switching between inks & or nibs or the little screen that if you type in the hex code of any color you like to make that color you type (or will be a separate add on instead of fiscally being on the pen)
+
+Color matching screen (add on or not):
+  * Is a screen that when you type in the hex code of any color it will mix different inks to create that same color you typed in
