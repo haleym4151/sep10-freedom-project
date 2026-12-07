@@ -73,4 +73,6 @@ Color picker pen for traditional artists:
     * Is durable enough where it wont break if you accidentally sit or step on it
   * Will hopefully be made out of a light, durable metal & or plastic 
     * One of the nibs would be the detector & all you do is pull down the detector
-    * Has a little screen to type in the hex code of any color you like
+    * Has a little screen to type in the hex code of any color you like to make that color you type (or will be a separate add on instead of fiscally being on the pen)
+  * Instructions on how to refill, clean & care for the pen
+    * Care meaning, how to properly use the pen when switching between inks & or nibs or the little screen that if you type in the hex code of any color you like to make that color you type (or will be a separate add on instead of fiscally being on the pen)
