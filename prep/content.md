@@ -2,7 +2,7 @@
 Topic: **Arts/Crafts/Design**
 
 ## Overview/Introduction/Context
-* Arts/Crafts is the type of art that you draw and use your creativity to create what you like on either paper, a white board, on cardboard, plastic, etc... or use any device with a drawing app.
+* Arts/Crafts is the type of art that you draw and use your creativity to create what you like on either paper, a white board, on cardboard, plastic, etc... or use any device with a drawing app. You use your imaginations to either draw or fiscally make something out of nothing like cutting & taping paper to make a 3D looking snow flake.
 * The design part is part of the crafts like creating and designing props for a costume/cosplay or like designing clothes & then making them into something I can actually wear.
 
 ## Part A: Existing technology
@@ -58,20 +58,19 @@ Topic: **Arts/Crafts/Design**
   * Helps with those who struggle with learning digital art
  * This would considerably be both Hardware & Software due the fact that it is a physical sketchbook/notebook that can become a sketch-pad, that connects to Bluetooth & has it's very own app to pair with it. On the website itself it is a bit pricey, but if you look hard enough like on Amazon you can get for a lot cheaper with of course other cheaper alternatives.
 
-## Part B: possible future technology
+## Part B: Possible future technology
 Color picker pen for traditional artists:
   * Can detect different colors
-  * All inside of a small, not that big of a casing
-  * Can make pen ink that same color
-  * Would look like one of those multicolored pens
-  * One of the nibs would be the detector & all you do is pull down the detector
-  * Has a little screen to type in the hex code of any color you like
-  * Has the two different primary colors; rgb & myc
-  * Will have black & a very pigmented white
+    * Can make pen ink that same color
+    * Has the two different primary colors; rgb & myc
+    * Will have black & a very pigmented white
   * Smooth formula of the ink
-  * 6 inches in height & 2 & 1/2 in width
   * Water & smug proof
-  * Two different formulas that people can use: one is the Water & smug proof while the other is more of a water base for the custom brush nib
-  * Will have a custom brush tip nib for people who like shading without cross hatching or they can do both
-  * Is durable enough where it wont break if you accidentally sit or step on it
+  * Can have two different formulas that people can use: one is the Water & smug proof while the other is more of a water base for the custom brush nib
+    * Will also come with a custom brush tip nib for people who like shading without cross hatching or they can do both
+  * All inside of a small, not that big of a casing that would look like one of those multicolored pens
+    * 6 inches in height & 2 & 1/2 in width
+    * Is durable enough where it wont break if you accidentally sit or step on it
   * Will hopefully be made out of a light, durable metal & or plastic 
+    * One of the nibs would be the detector & all you do is pull down the detector
+    * Has a little screen to type in the hex code of any color you like
