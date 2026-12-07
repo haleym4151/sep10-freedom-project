@@ -3,7 +3,7 @@ Topic: **Arts/Crafts/Design**
 
 ## Overview/Introduction/Context
 * Arts/Crafts is the type of art that you draw and use your creativity to create what you like on either paper, a white board, on cardboard, plastic, etc... or use any device with a drawing app. You use your imaginations to either draw or fiscally make something out of nothing like cutting & taping paper to make a 3D looking snow flake.
-* The design part is part of the crafts like creating and designing props for a costume/cosplay or like designing clothes & then making them into something I can actually wear.
+* The design part is part of the crafts like creating and designing props for a costume/cosplay or like designing clothes & then making them into something I can actually wear. It can also mean either fiscally making something out of nothing like cutting & taping paper to make a 3D looking snow flake.
 
 ## Part A: Existing technology
 * A sketch book that allows you to draw in the book & is able to connect to your phone or computer, allowing you to see your drawing in your computer or phone & with you also allowed to continue drawing while being connected. I found one made by the company called, "[The Syncify](https://thesyncify.com/products/premium-edition-syncify-sketchtab-duo-pro)" with it's prouduct called the Sketchtab.
